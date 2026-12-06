@@ -809,7 +809,10 @@ html[lang='en'] .eyebrow {
   justify-content: center;
 }
 .pillar__shots img {
-  width: 33%;
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+  height: auto;
   border-radius: 18px 18px 0 0;
   border: 1px solid var(--line-2);
   border-block-end: 0;
@@ -1529,4 +1532,17 @@ html.js [data-reveal].is-in {
     opacity: 1;
     transform: none;
   }
+}
+
+/* ---------- touch targets ---------- */
+.icon-btn { width: 44px; height: 44px; }
+.lang-btn { height: 44px; padding-inline: 14px; }
+.nav__links a { display: flex; align-items: center; min-height: 44px; }
+.nav__cta { min-height: 44px; }
+.copy { display: inline-flex; align-items: center; min-height: 44px; padding-block: 0; }
+.footer__cols a { display: flex; align-items: center; min-height: 44px; padding-block: 0; }
+
+/* single-phone hero wherever the hero is one column */
+@media (max-width: 1040px) {
+  .p-hero--l, .p-hero--r, .chip-float { display: none; }
 }
