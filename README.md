@@ -27,11 +27,11 @@
 
 <div dir="rtl">
 
-| الرئيسية | الأذكار | مواقيت الصلاة |
+| الرئيسية | المصحف | القبلة |
 |:---:|:---:|:---:|
-| <img src="screenshots/home_light.png" width="240"> | <img src="screenshots/adhkar_light.png" width="240"> | <img src="screenshots/prayer_light.png" width="240"> |
-| **المصحف** | **القبلة** | **الخزنة** |
-| <img src="screenshots/quran_light.png" width="240"> | <img src="screenshots/qibla_light.png" width="240"> | <img src="screenshots/vault_light.png" width="240"> |
+| <img src="screenshots/home_light.png" width="240"> | <img src="screenshots/quran_light.png" width="240"> | <img src="screenshots/qibla_light.png" width="240"> |
+| **المعرض** | **الصوتيات** | **المزيد** |
+| <img src="screenshots/gallery_light.png" width="240"> | <img src="screenshots/music_light.png" width="240"> | <img src="screenshots/tools_light.png" width="240"> |
 
 </div>
 
@@ -39,9 +39,21 @@
 
 ### 🌙 الوضع الليلي
 
-| الرئيسية | المصحف | الأدوات |
+| الرئيسية | المصحف | المزيد |
 |:---:|:---:|:---:|
 | <img src="screenshots/home_dark.png" width="240"> | <img src="screenshots/quran_dark.png" width="240"> | <img src="screenshots/tools_dark.png" width="240"> |
+| **المعرض** | **الصوتيات** | **القبلة** |
+| <img src="screenshots/gallery_dark.png" width="240"> | <img src="screenshots/music_dark.png" width="240"> | <img src="screenshots/qibla_dark.png" width="240"> |
+
+</div>
+
+<div dir="rtl">
+
+### 📱 الودجات
+
+| ودجة الصلاة القادمة | ودجة آية اليوم |
+|:---:|:---:|
+| <img src="screenshots/widget_prayer.png" width="300"> | <img src="screenshots/widget_verse.png" width="300"> |
 
 </div>
 
