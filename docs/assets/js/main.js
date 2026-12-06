@@ -176,7 +176,11 @@
     var desc = $('[data-shot-desc]');
     var state = { screen: tabs.length ? tabs[0].dataset.screen : 'home', theme: 'light' };
 
-    function src(name, theme) { return 'assets/screens/' + name + '-' + theme + '.webp'; }
+    /* resolve screenshot paths from this script's own URL so the English page
+       (served from /en/) still finds ../assets/screens/ */
+    var scriptUrl = (document.currentScript && document.currentScript.src) || '';
+    var screenBase = scriptUrl ? scriptUrl.replace(/js\/main\.js.*$/, 'screens/') : 'assets/screens/';
+    function src(name, theme) { return screenBase + name + '-' + theme + '.webp'; }
 
     function paint() {
       var on = layerA.classList.contains('is-on') ? layerA : layerB;
