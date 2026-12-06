@@ -1542,6 +1542,15 @@ html.js [data-reveal].is-in {
 .copy { display: inline-flex; align-items: center; min-height: 44px; padding-block: 0; }
 .footer__cols a { display: flex; align-items: center; min-height: 44px; padding-block: 0; }
 
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.switcher button {
+  min-height: 44px;
+}
+
 /* single-phone hero wherever the hero is one column */
 @media (max-width: 1040px) {
   .p-hero--l, .p-hero--r, .chip-float { display: none; }
