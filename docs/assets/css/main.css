@@ -560,22 +560,7 @@ html[lang='en'] .eyebrow {
   object-fit: cover;
   object-position: top center;
 }
-.phone__notch {
-  position: absolute;
-  inset-block-start: 16px;
-  inset-inline-start: 50%;
-  translate: -50% 0;
-  width: 78px;
-  height: 22px;
-  border-radius: 999px;
-  background: #0a0908;
-  z-index: 2;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06);
-}
-[data-theme='light'] .phone__notch {
-  background: #17120d;
-}
-
+[data-theme='light'] 
 .hero__art {
   position: relative;
   height: 630px;
