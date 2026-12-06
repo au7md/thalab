@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| **الإصدار الحالي** | `1.1.0` (build 7100) |
+| **الإصدار** | `1.1.0` (build 7100) |
 | **اسم الحزمة** | `com.au7md.thalab_app` |
 | **أقل إصدار أندرويد** | 7.0 (API 24) |
 | **حجم الـAPK** | ‎53.6 ميجابايت |
@@ -22,19 +22,6 @@
     <img src="https://img.shields.io/badge/تحميل%20الـAPK-v1.1.0-E86A17?style=for-the-badge&logo=android&logoColor=white" alt="تحميل الـAPK">
   </a>
 </p>
-
-## 🆕 الجديد في 1.1.0
-
-<div dir="rtl">
-
-- **ودجات الشاشة الرئيسية** — ثلاث ودجات عربية: الصلاة القادمة بعدّاد تنازلي حي ولون بيتغيّر مع كل صلاة، جدول صلوات اليوم كامل، وآية اليوم. بأحجام متعددة، وبتتحدّث من جوه التطبيق ومن النظام.
-- **صفحة الملف الشخصي** — الاسم بقى أول الصفحة وظاهر دائمًا، والصفحة اتقسّمت لأقسام (المؤشرات، الأوسمة، التخصيص) مع اختصارات سريعة.
-- **الخزنة الموحّدة** — خزنة واحدة برقم سري من 6 أرقام للصور والملفات والملاحظات والكبسولات، مع نقل آمن لبيانات الخزنة القديمة.
-- **مشغّل الفيديو** — زر تدوير مباشر، وورقة خيارات تشغيل قابلة للتمرير، والموضع بيتحفظ ويرجع له حتى بعد الخروج من التطبيق.
-- **المعرض والصوتيات** — اللي بيتحفظ من المحرر بيظهر في المعرض فورًا، واستخراج الصوت بيحدّث مكتبة الموسيقى على طول.
-- **المصحف** — وضوح التشكيل في الوضع الليلي، واختصار «بدون نت» بيتحوّل لـ«المصحف محمّل» بعد التحقق من الـ604 صفحة.
-
-</div>
 
 ## 📸 لقطات من التطبيق
 
@@ -123,20 +110,11 @@ No account, no sign-in, and most of it works **offline**. Built with Flutter.
 
 | | |
 |---|---|
-| **Version** | `1.1.0` (build 7100) |
+| **Version** | `1.1.0` (build 7100) — first official release |
 | **Package** | `com.au7md.thalab_app` |
 | **Min Android** | 7.0 (API 24) |
 | **APK size** | 53.6 MB |
 | **Privacy policy** | [au7md.github.io/thalab-legal](https://au7md.github.io/thalab-legal/) |
-
-## What's new in 1.1.0
-
-- **Home-screen widgets** — three Arabic widgets: the next prayer with a live countdown and a colour that changes with each prayer, the full day's prayer table, and the verse of the day. Multiple sizes, refreshed from the app and by the system.
-- **Profile page** — your name is now at the top of the page and always visible, and the page is split into sections (stats, badges, customisation) with quick shortcuts.
-- **Video player** — a direct rotate button, a scrollable playback options sheet, and your position is kept and restored even after leaving the app.
-- **One unified vault** — a single 6-digit PIN for photos, files, notes and time capsules, with a safe migration from the old vault.
-- **Gallery and audio** — anything saved from the editor shows up in the gallery immediately, and extracting audio refreshes the music library right away.
-- **The Quran** — clearer diacritics in dark mode, and the offline shortcut becomes "Quran downloaded" once all 604 pages are verified.
 
 ## Features
 
