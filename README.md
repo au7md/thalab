@@ -10,15 +10,24 @@
 
 | | |
 |---|---|
-| **الإصدار** | `1.1.0` (build 7100) |
+| **الإصدار** | `1.1.0` (build 9101) |
 | **اسم الحزمة** | `com.au7md.thalab_app` |
 | **أقل إصدار أندرويد** | 7.0 (API 24) |
-| **حجم الـAPK** | ‎102.2 ميجابايت |
+| **حجم الـAPK** | 53.6 ميجا (64-بت) · 52.3 ميجا (32-بت) · 102.2 ميجا (العالمية) |
 | **آخر تحديث** | 6 ديسمبر 2026 |
 | **سياسة الخصوصية** | [au7md.github.io/thalab-legal](https://au7md.github.io/thalab-legal/) |
 
+| الملف | الأجهزة | الحجم | رقم البناء |
+|:--|:--|:--|:--|
+| `Thalab-arm64.apk` | أندرويد 64-بت — معظم الأجهزة الحديثة | 53.6 ميجا | 9101 |
+| `Thalab-arm32.apk` | أندرويد 32-بت — الأجهزة الأقدم | 52.3 ميجا | 8101 |
+| `Thalab.apk` | نسخة عالمية تشتغل على أي جهاز | 102.2 ميجا | 9201 |
+
+البصمات الكاملة للملفات التلاتة في [SHA256SUMS.txt](SHA256SUMS.txt). النسخة العالمية رقمها الأعلى، فبتتثبت فوق أي نسخة تانية من غير مسح.
+
+
 <p align="center">
-  <a href="https://github.com/au7md/thalab/releases/latest/download/Thalab.apk">
+  <a href="https://github.com/au7md/thalab/releases/latest/download/Thalab-arm64.apk">
     <img src="https://img.shields.io/badge/تحميل%20الـAPK-v1.1.0-E86A17?style=for-the-badge&logo=android&logoColor=white" alt="تحميل الـAPK">
   </a>
 </p>
@@ -82,7 +91,7 @@
 
 <div dir="rtl">
 
-1. نزّل ملف `Thalab.apk` من [صفحة الإصدارات](../../releases/latest).
+1. نزّل `Thalab-arm64.apk` للأجهزة الحديثة، أو `Thalab-arm32.apk` للأجهزة القديمة، أو `Thalab.apk` لو مش عارف جهازك — من [صفحة الإصدارات](../../releases/latest).
 2. لو ظهرت رسالة **«التثبيت من مصادر غير معروفة»**، اسمح للمتصفح أو مدير الملفات بالتثبيت من الإعدادات.
 3. افتح الملف واضغط **تثبيت**.
 
@@ -122,11 +131,20 @@ No account, no sign-in, and most of it works **offline**. Built with Flutter.
 
 | | |
 |---|---|
-| **Version** | `1.1.0` (build 7100) — first official release |
+| **Version** | `1.1.0` (build 9101) — first official release |
 | **Package** | `com.au7md.thalab_app` |
 | **Min Android** | 7.0 (API 24) |
-| **APK size** | 102.2 MB |
+| **APK size** | 53.6 ميجا (64-bit) · 52.3 ميجا (32-bit) · 102.2 ميجا (universal) |
 | **Privacy policy** | [au7md.github.io/thalab-legal](https://au7md.github.io/thalab-legal/) |
+
+| File | Devices | Size | Build |
+|:--|:--|:--|:--|
+| `Thalab-arm64.apk` | 64-bit Android — most modern phones | 53.6 ميجا | 9101 |
+| `Thalab-arm32.apk` | 32-bit Android — older phones | 52.3 ميجا | 8101 |
+| `Thalab.apk` | Universal build that runs on any device | 102.2 ميجا | 9201 |
+
+Full hashes for all three files are in [SHA256SUMS.txt](SHA256SUMS.txt). The universal build carries the highest build number, so it installs over either of the other two without uninstalling.
+
 
 ## Features
 
@@ -147,7 +165,7 @@ No account, no sign-in, and most of it works **offline**. Built with Flutter.
 
 ## Install
 
-1. Download `Thalab.apk` from the [latest release](../../releases/latest).
+1. Download `Thalab-arm64.apk` for modern devices, `Thalab-arm32.apk` for older ones, or `Thalab.apk` if you are not sure — from the [latest release](../../releases/latest).
 2. If Android asks, allow your browser or file manager to **install unknown apps**.
 3. Open the file and tap **Install**.
 

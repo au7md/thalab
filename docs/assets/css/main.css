@@ -1539,3 +1539,8 @@ html.js [data-reveal].is-in {
 @media (max-width: 1040px) {
   .p-hero--l, .p-hero--r, .chip-float { display: none; }
 }
+
+/* download fallback line under the download buttons */
+.hero__alt { margin-block-start: 14px; margin-block-end: 0; font-size: 14px; line-height: 1.7; color: var(--muted); }
+.hero__alt a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.cta .hero__alt { margin-block-start: 12px; }
