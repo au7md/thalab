@@ -134,14 +134,14 @@ No account, no sign-in, and most of it works **offline**. Built with Flutter.
 | **Version** | `1.1.0` (build 9101) — first official release |
 | **Package** | `com.au7md.thalab_app` |
 | **Min Android** | 7.0 (API 24) |
-| **APK size** | 53.6 ميجا (64-bit) · 52.3 ميجا (32-bit) · 102.2 ميجا (universal) |
+| **APK size** | 53.6 MB (64-bit) · 52.3 MB (32-bit) · 102.2 MB (universal) |
 | **Privacy policy** | [au7md.github.io/thalab-legal](https://au7md.github.io/thalab-legal/) |
 
 | File | Devices | Size | Build |
 |:--|:--|:--|:--|
-| `Thalab-arm64.apk` | 64-bit Android — most modern phones | 53.6 ميجا | 9101 |
-| `Thalab-arm32.apk` | 32-bit Android — older phones | 52.3 ميجا | 8101 |
-| `Thalab.apk` | Universal build that runs on any device | 102.2 ميجا | 9201 |
+| `Thalab-arm64.apk` | 64-bit Android — most modern phones | 53.6 MB | 9101 |
+| `Thalab-arm32.apk` | 32-bit Android — older phones | 52.3 MB | 8101 |
+| `Thalab.apk` | Universal build that runs on any device | 102.2 MB | 9201 |
 
 Full hashes for all three files are in [SHA256SUMS.txt](SHA256SUMS.txt). The universal build carries the highest build number, so it installs over either of the other two without uninstalling.
 
