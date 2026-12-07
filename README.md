@@ -23,7 +23,7 @@
 | `Thalab-arm32.apk` | أندرويد 32-بت — الأجهزة الأقدم | 52.3 ميجا | 8101 |
 | `Thalab.apk` | نسخة عالمية تشتغل على أي جهاز | 102.2 ميجا | 9201 |
 
-البصمات الكاملة للملفات التلاتة في [SHA256SUMS.txt](SHA256SUMS.txt). النسخة العالمية رقمها الأعلى، فبتتثبت فوق أي نسخة تانية من غير مسح.
+البصمات الكاملة للملفات التلاتة في [SHA256SUMS.txt](SHA256SUMS.txt). النسخة العالمية رقمها الأعلى، فبتتثبت فوق أي نسخة تانية من غير مسح. ولو ثبّتها الأول، مش هينفع تثبّت نسخة جهازك فوقها؛ فلو مش متأكد، ثبّت نسخة جهازك الأول.
 
 
 <p align="center">
@@ -143,7 +143,7 @@ No account, no sign-in, and most of it works **offline**. Built with Flutter.
 | `Thalab-arm32.apk` | 32-bit Android — older phones | 52.3 MB | 8101 |
 | `Thalab.apk` | Universal build that runs on any device | 102.2 MB | 9201 |
 
-Full hashes for all three files are in [SHA256SUMS.txt](SHA256SUMS.txt). The universal build carries the highest build number, so it installs over either of the other two without uninstalling.
+Full hashes for all three files are in [SHA256SUMS.txt](SHA256SUMS.txt). The universal build carries the highest build number, so it installs over either of the other two without uninstalling. If you install it first, the device builds cannot install over it, so if you are not sure, install the build for your device first.
 
 
 ## Features
