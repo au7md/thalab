@@ -13,7 +13,7 @@
 | **الإصدار** | `1.1.0` (build 7100) |
 | **اسم الحزمة** | `com.au7md.thalab_app` |
 | **أقل إصدار أندرويد** | 7.0 (API 24) |
-| **حجم الـAPK** | ‎53.6 ميجابايت |
+| **حجم الـAPK** | ‎102.2 ميجابايت |
 | **آخر تحديث** | 6 ديسمبر 2026 |
 | **سياسة الخصوصية** | [au7md.github.io/thalab-legal](https://au7md.github.io/thalab-legal/) |
 
@@ -91,7 +91,7 @@
 **التحقق من الملف:** بعد التنزيل، الهاش لازم يكون:
 
 ```
-SHA-256: 33077c539e472c01e97ba3876370e43bb4ec79bb3e554a8c1aff3ac19b5e66bd
+SHA-256: 173a32d715bf5a54e05405766c8bffdf5cbc4e44e6a35d55b5a32b8afd669939
 ```
 
 ملف `SHA256SUMS.txt` موجود في المستودع للتأكد بأمر واحد:
@@ -125,7 +125,7 @@ No account, no sign-in, and most of it works **offline**. Built with Flutter.
 | **Version** | `1.1.0` (build 7100) — first official release |
 | **Package** | `com.au7md.thalab_app` |
 | **Min Android** | 7.0 (API 24) |
-| **APK size** | 53.6 MB |
+| **APK size** | 102.2 MB |
 | **Privacy policy** | [au7md.github.io/thalab-legal](https://au7md.github.io/thalab-legal/) |
 
 ## Features
@@ -156,7 +156,7 @@ Every release is signed with the same key, so updates install over the old versi
 **Verify the download:**
 
 ```
-SHA-256: 33077c539e472c01e97ba3876370e43bb4ec79bb3e554a8c1aff3ac19b5e66bd
+SHA-256: 173a32d715bf5a54e05405766c8bffdf5cbc4e44e6a35d55b5a32b8afd669939
 ```
 
 ```bash
