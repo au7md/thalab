@@ -100,7 +100,7 @@
 **التحقق من الملف:** بعد التنزيل، الهاش لازم يكون:
 
 ```
-SHA-256: 173a32d715bf5a54e05405766c8bffdf5cbc4e44e6a35d55b5a32b8afd669939
+Thalab-arm64.apk  SHA-256: 0479d982e00960fa50f57899322aab24dc9ea97d99fda51d0f927efb97d79a01
 ```
 
 ملف `SHA256SUMS.txt` موجود في المستودع للتأكد بأمر واحد:
@@ -115,7 +115,7 @@ sha256sum -c SHA256SUMS.txt
 
 <div dir="rtl">
 
-التطبيق بدون حساب وبدون تسجيل دخول، وكل بياناتك (ملاحظاتك، صورتك، إعداداتك) بتفضل على جهازك. الاتصال بالإنترنت مستخدم في حالتين بس: تنزيل صفحات المصحف بطلب منك، وبث أصوات المؤقّت عند تشغيلها. النسخ الاحتياطي التلقائي لأندرويد معطّل، والخزنة مشفّرة بمفتاح ما بيخرجش من الجهاز.
+التطبيق بدون حساب وبدون تسجيل دخول، وكل بياناتك (ملاحظاتك، صورتك، إعداداتك) بتفضل على جهازك. الاتصال بالإنترنت مستخدم لأغراض محددة بس: صفحات المصحف (تنزيلها كلها بطلبك أو تحميل صفحة منفردة عند قراءتها)، وبث الأصوات المحيطية من Pixabay عند تشغيلها، وتنزيل أصوات أذان إضافية تختارها بنفسك، وفحص أحدث إصدار من مستودع التحميل العام مرة كل 24 ساعة كحد أقصى عند فتح قسم «المزيد» (ويمكن إيقافه من الإعدادات). النسخ الاحتياطي التلقائي لأندرويد معطّل، والخزنة مشفّرة بمفتاح ما بيخرجش من الجهاز.
 
 التفاصيل كاملة في [سياسة الخصوصية](https://au7md.github.io/thalab-legal/).
 
@@ -174,7 +174,7 @@ Every release is signed with the same key, so updates install over the old versi
 **Verify the download:**
 
 ```
-SHA-256: 173a32d715bf5a54e05405766c8bffdf5cbc4e44e6a35d55b5a32b8afd669939
+Thalab-arm64.apk  SHA-256: 0479d982e00960fa50f57899322aab24dc9ea97d99fda51d0f927efb97d79a01
 ```
 
 ```bash
@@ -183,7 +183,7 @@ sha256sum -c SHA256SUMS.txt
 
 ## Privacy
 
-No account and no sign-in. Your notes, photos and settings stay on your device. The app uses the network only to download mushaf pages when you ask, and to stream timer ambience when you start it. Android's automatic backup is off, and the vault is encrypted with a key that never leaves the device. Full details: [privacy policy](https://au7md.github.io/thalab-legal/).
+No account and no sign-in. Your notes, photos and settings stay on your device. The app uses the network only for specific purposes: mushaf pages (downloading them all at your request, or loading a single page while reading), streaming ambient sounds from Pixabay when you play them, downloading extra adhan sounds you choose, and checking the public download repository for a newer release at most once every 24 hours when you open the More section (this can be turned off in Settings). Android's automatic backup is off, and the vault is encrypted with a key that never leaves the device. Full details: [privacy policy](https://au7md.github.io/thalab-legal/).
 
 ## About this repository
 
