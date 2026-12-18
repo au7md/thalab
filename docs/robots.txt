@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /stats/
 Sitemap: https://thalab.vercel.app/sitemap.xml
