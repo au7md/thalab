@@ -48,3 +48,21 @@ figure.phone{margin:0}
 @media(prefers-reduced-motion:reduce){.herofox{animation:none}}
 
 @media(max-width:620px){.wrap{padding:0 14px}.hrow{padding:10px 0}.actions{gap:4px;padding:4px}.actions .btn{padding:8px 14px}.actions .iconbtn{width:40px;height:40px}.chips{display:grid;grid-template-columns:1fr 1fr;gap:10px}.chip{justify-content:center;padding:8px 6px;font-size:15px}.cta .btn{flex:1 1 150px}}
+/* v17 dynamic shortcuts */
+.actions{gap:6px;padding:6px;background:linear-gradient(135deg,color-mix(in srgb,var(--card) 92%,#fff),var(--soft));border-radius:999px;box-shadow:0 10px 28px rgba(120,72,20,.14),inset 0 1px 0 rgba(255,255,255,.65)}
+.actions a,.actions button{transition:transform .22s ease,background .22s ease,color .22s ease,box-shadow .22s ease}
+.actions a:hover,.actions button:hover{transform:translateY(-2px)}
+.actions a:active,.actions button:active{transform:scale(.96)}
+.actions .btn{gap:7px;background:linear-gradient(135deg,#ff9a3d,var(--or) 55%,var(--or2));box-shadow:0 8px 20px rgba(239,125,26,.34)}
+.actions .btn.ghost{background:transparent}
+.actions .iconbtn{display:grid;place-items:center;background:color-mix(in srgb,var(--soft) 82%,#fff);color:var(--or2)}
+.actions svg,.btn svg,.chip svg{width:19px;height:19px;flex:0 0 auto}
+.iconbtn .sun{display:none}html[data-theme=dark] .iconbtn .sun{display:block}html[data-theme=dark] .iconbtn .moon{display:none}
+.btn{gap:8px;transition:transform .22s ease,box-shadow .22s ease,background .22s ease}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(239,125,26,.32)}.btn:active{transform:scale(.97)}
+.btn.ghost:hover{background:var(--soft);box-shadow:0 10px 24px rgba(120,72,20,.12)}
+.chip{gap:8px;background:linear-gradient(135deg,var(--card),var(--soft));transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.chip::before{content:none}.chip svg{color:var(--or);width:18px;height:18px}.chip:hover{transform:translateY(-3px);border-color:#f3c489;box-shadow:0 14px 30px rgba(120,72,20,.14)}
+nav a{position:relative;padding:6px 2px;transition:color .2s ease}nav a::after{content:'';position:absolute;inset-inline:0;bottom:0;height:3px;border-radius:99px;background:var(--or);transform:scaleX(0);transition:transform .25s ease}nav a:hover{color:var(--or2)}nav a:hover::after{transform:scaleX(1)}
+:focus-visible{outline:3px solid rgba(239,125,26,.45);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.actions a,.actions button,.btn,.chip,nav a::after{transition:none}.actions a:hover,.actions button:hover,.btn:hover,.chip:hover{transform:none}}
+
