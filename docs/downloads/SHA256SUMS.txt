@@ -1,0 +1,1 @@
+b45bc21c6ae1ffb7de1c9c6887860c78b33ee96c924f252e84a6efc3d9bbf25e  Thalab-1.2.0-arm64-v8a.apk

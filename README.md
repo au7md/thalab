@@ -8,6 +8,20 @@
 
 </div>
 
+<div dir="rtl">
+
+## دور هذا المستودع
+
+هذا المستودع هو **موقع الثعلب وصفحة توزيعه** فقط، وليس كود التطبيق (الكود غير منشور هنا):
+
+- `docs/` — الموقع المنشور على [au7md.github.io/thalab](https://au7md.github.io/thalab/) (GitHub Pages).
+- `docs/downloads/` — ملف التحميل المباشر من الموقع نفسه (`Thalab-1.2.0-arm64-v8a.apk`) وبصمته في `docs/downloads/SHA256SUMS.txt`؛ زر «للتحميل» يربط بهذا الملف برابط نسبي.
+- `SHA256SUMS.txt` في الجذر — بصمات ملفات إصدار 1.1.0 المنشورة في Releases، وروابطها باقية كما هي.
+- `screenshots/` — لقطات التطبيق المعروضة أعلاه.
+- سياسة الخصوصية الرسمية الوحيدة على [au7md.github.io/thalab-legal](https://au7md.github.io/thalab-legal/)؛ و`docs/privacy/` (و`docs/en/privacy/`) مجرد تحويل إليها حتى لا تتكرر نسختان.
+
+</div>
+
 | | |
 |---|---|
 | **الإصدار** | `1.1.0` (build 9101) |
@@ -187,6 +201,6 @@ No account and no sign-in. Your notes, photos and settings stay on your device. 
 
 ## About this repository
 
-This repository is the **distribution page** for Thalab: it holds the released APK, its checksums, and the screenshots above. The application **source code is private** and is not published here. Screenshots are from the app running on a real phone.
+This repository is the **website and distribution page** for Thalab only: `docs/` is the site published at [au7md.github.io/thalab](https://au7md.github.io/thalab/), `docs/downloads/` holds the direct-download APK (`Thalab-1.2.0-arm64-v8a.apk`) and its `SHA256SUMS.txt`, the root `SHA256SUMS.txt` covers the 1.1.0 release files, and `screenshots/` holds the screenshots above. The single official privacy policy lives at [au7md.github.io/thalab-legal](https://au7md.github.io/thalab-legal/); `docs/privacy/` and `docs/en/privacy/` only redirect to it. The application **source code is private** and is not published here. Screenshots are from the app running on a real phone.
 
 Made by an independent developer in Egypt. Issues and feedback are welcome in [Issues](../../issues).
