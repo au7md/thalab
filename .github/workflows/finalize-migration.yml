@@ -35,7 +35,7 @@ jobs:
           pages = list(pathlib.Path('docs/mushaf/v1.1.1').glob('page_*.webp'))
           print('mushaf pages:', len(pages))
           assert len(pages) >= 600
-          assert pathlib.Path('docs/mushaf/v1.1.1/SHA256SUMS.txt').exists()
+          assert pathlib.Path('docs/mushaf/v1.1.1/SHA256SUMS').exists()
           for name in ('mohamed-hospitals', 'webmaps'):
               files = [p for p in (pathlib.Path('docs')/name).rglob('*') if p.is_file()]
               print(name, len(files), 'files')
