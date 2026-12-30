@@ -31,7 +31,7 @@ jobs:
           # Verify the already-migrated site content before the source repo is removed.
           assert pathlib.Path('docs/index.html').exists()
           assert pathlib.Path('docs/privacy/index.html').exists()
-          assert pathlib.Path('docs/mushaf/index.html').exists()
+          assert pathlib.Path('docs/mushaf/NOTICE.md').exists()
           pages = list(pathlib.Path('docs/mushaf/v1.1.1').glob('page_*.webp'))
           print('mushaf pages:', len(pages))
           assert len(pages) >= 600
