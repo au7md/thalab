@@ -26,8 +26,7 @@ jobs:
           else
             gh release create v27.1.2 dist/* --title "Thalab 27.1.2" --notes "Thalab 27.1.2+25700 signed release. Variants: arm64-v8a (recommended), armeabi-v7a, x86_64, universal. SHA256SUMS.txt included. Privacy: https://au7md.github.io/thalab/privacy/"
           fi
-          sed -i 's/1\.2\.0/27.1.2/g' docs/index.html docs/404.html README.md docs/privacy/index.html
-          sed -i 's/thalab-legal/thalab/g' docs/privacy/index.html
+          sed -i 's/1\.2\.0/27.1.2/g' docs/index.html docs/404.html README.md docs/privacy/index.html && sed -i 's/thalab-legal/thalab/g' docs/privacy/index.html && sed -i 's/2026-12-25/2026-12-30/g; s/غير منشورة لهذا الإصدار بعد/متاحة للتحميل المباشر في قسم نسخ التحميل/; s/المتاحة رسميًا الآن من إصدار 27.1.2 هي arm64-v8a/كل النسخ متاحة رسميًا الآن من إصدار 27.1.2/; s/b45bc21c6ae1ffb7de1c9c6887860c78b33ee96c924f252e84a6efc3d9bbf25e/انظر SHA256SUMS.txt/' docs/index.html
           python3 - <<'PY'
           import pathlib
           p=pathlib.Path('docs/index.html'); s=p.read_text()
