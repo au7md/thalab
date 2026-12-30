@@ -47,6 +47,7 @@ jobs:
           git add docs/index.html docs/404.html docs/privacy/index.html README.md SHA256SUMS.txt docs/downloads/SHA256SUMS.txt
           git commit -m "site: publish 27.1.2 variants with direct links" || echo "no site changes"
           git push
-curl -fsSL -o docs/mushaf/v1.1.1/SHA256SUMS https://au7md.github.io/thalab-legal/mushaf/v1.1.1/SHA256SUMS && (cd docs/mushaf/v1.1.1 && sha256sum -c SHA256SUMS)
+          curl -fsSL -o docs/mushaf/v1.1.1/SHA256SUMS https://au7md.github.io/thalab-legal/mushaf/v1.1.1/SHA256SUMS && (cd docs/mushaf/v1.1.1 && sha256sum -c SHA256SUMS)
           git add docs/mushaf/v1.1.1/SHA256SUMS && git commit -m "site: add mushaf SHA256SUMS" && git push
+                    
           
