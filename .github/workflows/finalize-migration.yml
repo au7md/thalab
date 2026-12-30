@@ -1,0 +1,51 @@
+name: Finalize migration (one-time)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preserve independent maps and clean old workflows
+        run: |
+          set -eux
+          git clone --depth 1 https://github.com/au7md/thalab-legal.git /tmp/legal
+          python3 - <<'PY'
+          import pathlib, shutil
+          legal = pathlib.Path('/tmp/legal')
+          for name in ('mohamed-hospitals', 'webmaps'):
+              src = legal / name
+              dst = pathlib.Path('docs') / name
+              assert (src / 'index.html').exists() or list(src.rglob('index.html')), name
+              if dst.exists():
+                  shutil.rmtree(dst)
+              shutil.copytree(src, dst)
+              for p in dst.rglob('*'):
+                  if p.is_file() and p.suffix.lower() in {'.html', '.js', '.json', '.md', '.txt', '.css'}:
+                      t = p.read_text(errors='ignore')
+                      t2 = t.replace('raw.githubusercontent.com/au7md/thalab-legal/main/mohamed-hospitals/', 'raw.githubusercontent.com/au7md/thalab/main/docs/mohamed-hospitals/')
+                      t2 = t2.replace('au7md.github.io/thalab-legal/', 'au7md.github.io/thalab/')
+                      if t2 != t:
+                          p.write_text(t2)
+          # Verify the already-migrated site content before the source repo is removed.
+          assert pathlib.Path('docs/index.html').exists()
+          assert pathlib.Path('docs/privacy/index.html').exists()
+          assert pathlib.Path('docs/mushaf/index.html').exists()
+          pages = list(pathlib.Path('docs/mushaf/v1.1.1').glob('page_*.webp'))
+          print('mushaf pages:', len(pages))
+          assert len(pages) >= 600
+          assert pathlib.Path('docs/mushaf/v1.1.1/SHA256SUMS.txt').exists()
+          for name in ('mohamed-hospitals', 'webmaps'):
+              files = [p for p in (pathlib.Path('docs')/name).rglob('*') if p.is_file()]
+              print(name, len(files), 'files')
+              assert files
+          PY
+          rm -f .github/workflows/import-privacy-mushaf.yml .github/workflows/publish-release.yml .github/workflows/finalize-migration.yml
+          if grep -R "thalab-legal" docs README.md tools 2>/dev/null; then echo 'stale thalab-legal reference remains'; exit 1; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Preserve independent maps and clean old workflows"
+          git push
