@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المنشآت الصحية داخل مدينة بني سويف</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+body{font-family:'Segoe UI',Tahoma,sans-serif;margin:0;background:#f7f3ea;color:#2e2a24}
+.page{max-width:920px;margin:0 auto;padding:28px 18px 10px}
+h1{font-size:26px;color:#14665a;margin:0 0 4px;border-bottom:3px solid #14665a;padding-bottom:10px}
+.by{color:#6b6252;margin:8px 0 18px}
+p{line-height:2.05;font-size:16px}
+h2{color:#14665a;font-size:20px;margin:30px 0 8px}
+table.list{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
+table.list th{background:#14665a;color:#fff;padding:9px 6px;text-align:right}
+table.list td{padding:8px 6px;border-bottom:1px solid #e3dccb}
+table.list tr:nth-child(even) td{background:#faf7ef}
+#map{height:520px;border:1px solid #cbbfa3}
+.box{background:#232323;border:1px solid #3a3a3a;padding:16px;margin:14px 0;color:#eee}
+.box h3{color:#f2f2f2}
+.numbers{display:flex;gap:0;flex-wrap:wrap;background:#1b1b1b;color:#fff;margin:14px 0;border:1px solid #3a3a3a}
+.numbers div{flex:1;min-width:150px;text-align:center;padding:14px 6px;border-left:1px solid #3a3a3a}
+.numbers b{display:block;font-size:24px}
+a.dl{color:#14665a;font-weight:bold}
+.legend{background:#fff;padding:8px 12px;line-height:1.9;font-size:14px;border:1px solid #ccc}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-left:6px;vertical-align:middle}
+.foot{text-align:center;color:#8a7f68;font-size:13px;padding:20px}
+</style></head><body>
+<div class="page">
+<h1>المنشآت الصحية داخل مدينة بني سويف</h1>
+<div class="by">محمد أحمد عطا أحمد</div>
+
+<p>المشروع ده عن أماكن المستشفيات والمراكز الصحية اللي جوه مدينة بني سويف. جمعت أسماء المنشآت ومواقعها، وكل منشأة ليها نقطة على الخريطة وصف في الجدول اللي تحت. وصل عددها لتلتاشر منشأة ما بين مستشفيات عامة وجامعية وتأمين صحي وخاصة ومراكز تخصصية. أعداد الأسرة والأطباء والتمريض اللي في الشغل أرقام تقديرية حطيتها للتدريب، مش بيانات رسمية طالعة من المنشآت نفسها.</p>
+
+<h2>بيانات المنشآت</h2>
+<table class="list">
+<tr><th>المنشأة</th><th>النوع</th><th>القطاع</th><th>الأسرة*</th><th>الأطباء*</th><th>التمريض*</th><th>الأقسام</th></tr>
+<tr><td>مستشفى بني سويف العام</td><td>مستشفى عام</td><td>حكومي</td><td>315</td><td>210</td><td>380</td><td>18</td></tr><tr><td>مستشفى الجامعة</td><td>مستشفى جامعي</td><td>جامعي</td><td>450</td><td>320</td><td>520</td><td>22</td></tr><tr><td>مستشفى التأمين الصحي ببني سويف</td><td>مستشفى تأمين صحي</td><td>تأمين صحي</td><td>180</td><td>130</td><td>240</td><td>14</td></tr><tr><td>عيادة بني سويف الشاملة - التأمين الصحي</td><td>عيادة شاملة</td><td>تأمين صحي</td><td>0</td><td>45</td><td>60</td><td>12</td></tr><tr><td>مستشفى بني سويف للصحة النفسية وعلاج الإدمان</td><td>مستشفى تخصصي</td><td>حكومي</td><td>150</td><td>40</td><td>110</td><td>6</td></tr><tr><td>مستشفى الدعوة</td><td>مستشفى</td><td>غير محدد</td><td>90</td><td>65</td><td>110</td><td>10</td></tr><tr><td>مستشفى الزهراء</td><td>مستشفى</td><td>غير محدد</td><td>70</td><td>50</td><td>85</td><td>9</td></tr><tr><td>مركز الرواد التخصصي للعيون</td><td>مركز عيون تخصصي</td><td>خاص</td><td>20</td><td>25</td><td>35</td><td>4</td></tr><tr><td>مستشفى برج الجزيرة</td><td>مستشفى</td><td>خاص</td><td>60</td><td>45</td><td>75</td><td>8</td></tr><tr><td>مستشفى سانت تريز</td><td>مستشفى</td><td>خاص</td><td>55</td><td>40</td><td>70</td><td>8</td></tr><tr><td>مستشفى الهلال الأحمر</td><td>مستشفى</td><td>غير محدد</td><td>65</td><td>42</td><td>80</td><td>9</td></tr><tr><td>مركز الحياة الطبي المتكامل</td><td>مركز طبي</td><td>غير محدد</td><td>35</td><td>55</td><td>60</td><td>11</td></tr><tr><td>عيادات مستشفى آدم الدولي - فرع بني سويف</td><td>عيادات تخصصية</td><td>خاص</td><td>5</td><td>18</td><td>22</td><td>3</td></tr>
+</table>
+<p style="font-size:13px;color:#6b6252">* أعداد تقديرية للتدريب.</p>
+
+<p>من الجدول باين الفرق الكبير بين المنشآت: مستشفى الجامعة والمستشفى العام هما الأكبر بفرق واضح عن الباقي، وبعدهم مستشفى التأمين الصحي والصحة النفسية. بقية المنشآت أصغر، وفيه عيادة شاملة شغلها عيادات خارجية فمفيهاش أسرة أصلًا.</p>
+
+<h2>الخريطة</h2>
+<div id="map"></div>
+<p>النقط كلها حمرا، وحجم النقطة على حسب عدد الأسرة التقديري، فالمنشأة الأكبر نقطتها أكبر. دوس على أي نقطة وهيطلع لك بيانات المنشأة. الخريطة على صورة قمر صناعي عشان الأماكن تبقى واضحة بالنسبة للشوارع والمباني اللي حواليها.</p>
+<p>أكبر منشأتين مش جنب بعض: مستشفى الجامعة شمال المدينة، والمستشفى العام على الكورنيش وجنبه مستشفى الصحة النفسية. مستشفى التأمين الصحي ناحية الشرق، وعيادته الشاملة أقرب لوسط المدينة. أما المستشفيات الخاصة والمراكز التخصصية فأغلبها حوالين وسط المدينة والشوارع الرئيسية، زي الزهراء والهلال الأحمر ومركز الحياة وعيادات آدم الدولي، وفيه مركز عيون ناحية الشمال الغربي.</p>
+
+<h2>شوية أرقام</h2>
+<div class="numbers">
+<div><b>13</b>منشأة</div><div><b>1,495</b>سرير تقديري</div><div><b>1,085</b>طبيب تقديري</div><div><b>1,847</b>تمريض تقديري</div>
+</div>
+<div class="box"><h3 style="margin-top:0">عدد المنشآت في كل قطاع</h3><canvas id="col" height="230"></canvas></div>
+<p>القطاع الخاص والمنشآت اللي قطاعها مش متحدد هما الأكثر عددًا، لكن أغلب الأسرة متركزة في المنشآت الكبيرة الحكومية والجامعية والتأمين، وده باين في الرسم اللي جاي لما نرتب المنشآت من الأكبر للأصغر.</p>
+<div class="box"><h3 style="margin-top:0">الأسرة التقديرية مرتبة من الأكبر للأصغر</h3><canvas id="line" height="260"></canvas></div>
+
+<p>اللي طلعت بيه من الشغل إن الخدمة الصحية في المدينة معتمدة على عدد صغير من المنشآت الكبيرة، وحواليها منشآت ومراكز أصغر منتشرة في الوسط. الأسماء والمواقع حقيقية، والأعداد تقديرية للتدريب، ولو اتوفرت أرقام رسمية الجدول والخريطة يتحدثوا بسهولة.</p>
+
+<h2>ملفات البيانات</h2>
+<p>الداتا اللي اتبنى عليها الشغل متاحة للتحميل:
+<a class="dl" href="#" onclick="dl('beni_suef_hospitals.zip');return false;">ملف الشيب فايل (zip)</a> —
+<a class="dl" href="beni_suef_hospitals.csv">ملف CSV</a></p>
+</div>
+<div class="foot">محمد أحمد عطا أحمد — المنشآت الصحية بمدينة بني سويف</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var data=[{"ID": "1", "NAME_AR": "مستشفى بني سويف العام", "NAME_EN": "Beni Suef General Hospital", "TYPE_AR": "مستشفى عام", "SECTOR": "حكومي", "BEDS": "315", "DOCTORS": "210", "NURSES": "380", "DEPTS": "18", "LAT": "29.06407", "LON": "31.10316", "OSM_ID": "way/97352998"}, {"ID": "2", "NAME_AR": "مستشفى الجامعة", "NAME_EN": "Beni Suef University Hospital", "TYPE_AR": "مستشفى جامعي", "SECTOR": "جامعي", "BEDS": "450", "DOCTORS": "320", "NURSES": "520", "DEPTS": "22", "LAT": "29.08019", "LON": "31.10536", "OSM_ID": "way/775858333"}, {"ID": "3", "NAME_AR": "مستشفى التأمين الصحي ببني سويف", "NAME_EN": "Health Insurance Hospital Beni Suef", "TYPE_AR": "مستشفى تأمين صحي", "SECTOR": "تأمين صحي", "BEDS": "180", "DOCTORS": "130", "NURSES": "240", "DEPTS": "14", "LAT": "29.07415", "LON": "31.11509", "OSM_ID": "node/4515942490"}, {"ID": "4", "NAME_AR": "عيادة بني سويف الشاملة - التأمين الصحي", "NAME_EN": "Beni Suef Comprehensive Clinic", "TYPE_AR": "عيادة شاملة", "SECTOR": "تأمين صحي", "BEDS": "0", "DOCTORS": "45", "NURSES": "60", "DEPTS": "12", "LAT": "29.07688", "LON": "31.08895", "OSM_ID": "node/13569028101"}, {"ID": "5", "NAME_AR": "مستشفى بني سويف للصحة النفسية وعلاج الإدمان", "NAME_EN": "Beni Suef Mental Health Hospital", "TYPE_AR": "مستشفى تخصصي", "SECTOR": "حكومي", "BEDS": "150", "DOCTORS": "40", "NURSES": "110", "DEPTS": "6", "LAT": "29.06504", "LON": "31.10331", "OSM_ID": "node/13914650873"}, {"ID": "6", "NAME_AR": "مستشفى الدعوة", "NAME_EN": "Al-Daawa Hospital", "TYPE_AR": "مستشفى", "SECTOR": "غير محدد", "BEDS": "90", "DOCTORS": "65", "NURSES": "110", "DEPTS": "10", "LAT": "29.06992", "LON": "31.08565", "OSM_ID": "node/4515942291"}, {"ID": "7", "NAME_AR": "مستشفى الزهراء", "NAME_EN": "Al-Zahraa Hospital", "TYPE_AR": "مستشفى", "SECTOR": "غير محدد", "BEDS": "70", "DOCTORS": "50", "NURSES": "85", "DEPTS": "9", "LAT": "29.07174", "LON": "31.09767", "OSM_ID": "way/772374854"}, {"ID": "8", "NAME_AR": "مركز الرواد التخصصي للعيون", "NAME_EN": "Al-Rowad Eye Center", "TYPE_AR": "مركز عيون تخصصي", "SECTOR": "خاص", "BEDS": "20", "DOCTORS": "25", "NURSES": "35", "DEPTS": "4", "LAT": "29.0814", "LON": "31.07951", "OSM_ID": "node/3966622104"}, {"ID": "9", "NAME_AR": "مستشفى برج الجزيرة", "NAME_EN": "Borg Al-Gazeera Hospital", "TYPE_AR": "مستشفى", "SECTOR": "خاص", "BEDS": "60", "DOCTORS": "45", "NURSES": "75", "DEPTS": "8", "LAT": "29.075824", "LON": "31.105126", "OSM_ID": ""}, {"ID": "10", "NAME_AR": "مستشفى سانت تريز", "NAME_EN": "St. Therese Hospital", "TYPE_AR": "مستشفى", "SECTOR": "خاص", "BEDS": "55", "DOCTORS": "40", "NURSES": "70", "DEPTS": "8", "LAT": "29.075996", "LON": "31.100612", "OSM_ID": ""}, {"ID": "11", "NAME_AR": "مستشفى الهلال الأحمر", "NAME_EN": "Red Crescent Hospital", "TYPE_AR": "مستشفى", "SECTOR": "غير محدد", "BEDS": "65", "DOCTORS": "42", "NURSES": "80", "DEPTS": "9", "LAT": "29.071599", "LON": "31.096834", "OSM_ID": ""}, {"ID": "12", "NAME_AR": "مركز الحياة الطبي المتكامل", "NAME_EN": "Al-Hayat Medical Center", "TYPE_AR": "مركز طبي", "SECTOR": "غير محدد", "BEDS": "35", "DOCTORS": "55", "NURSES": "60", "DEPTS": "11", "LAT": "29.070422", "LON": "31.098161", "OSM_ID": ""}, {"ID": "13", "NAME_AR": "عيادات مستشفى آدم الدولي - فرع بني سويف", "NAME_EN": "Adam International Hospital Clinics", "TYPE_AR": "عيادات تخصصية", "SECTOR": "خاص", "BEDS": "5", "DOCTORS": "18", "NURSES": "22", "DEPTS": "3", "LAT": "29.076471", "LON": "31.096833", "OSM_ID": ""}];
+var colors={'كل المنشآت':'#d32f2f'};
+var map=L.map('map').setView([29.072,31.098],14);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{attribution:'Esri World Imagery'}).addTo(map);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap © CARTO'}).addTo(map);
+var pts=[];
+data.forEach(function(r){
+ var rad=Math.max(6,Math.min(26,5+Math.sqrt(+r.BEDS)*1.05));
+ L.circleMarker([+r.LAT,+r.LON],{radius:rad,color:'#fff',weight:2,fillColor:'#d32f2f',fillOpacity:.85}).addTo(map)
+ .bindPopup('<b>'+r.NAME_AR+'</b><br>النوع: '+r.TYPE_AR+'<br>القطاع: '+r.SECTOR+'<br>الأسرة تقديري: '+r.BEDS+'<br>الأطباء تقديري: '+r.DOCTORS+'<br>التمريض تقديري: '+r.NURSES+'<br>الأقسام: '+r.DEPTS);
+ pts.push([+r.LAT,+r.LON]);
+});
+map.fitBounds(pts,{padding:[30,30]});
+var legend=L.control({position:'bottomleft'});
+legend.onAdd=function(){var d=L.DomUtil.create('div','legend');var t='<b>حجم النقطة حسب الأسرة</b><br>';for(var k in colors){t+='<span class="dot" style="background:'+colors[k]+'"></span>'+k+'<br>';}d.innerHTML=t;return d;};
+legend.addTo(map);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script>
+new Chart(document.getElementById('col'),{type:'bar',data:{labels:['خاص','غير محدد','حكومي','تأمين صحي','جامعي'],datasets:[{data:[4,4,2,2,1],backgroundColor:['#ef5350','#bdbdbd','#c62828','#66bb6a','#42a5f5']}]},options:{plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{stepSize:1,color:'#ccc'},grid:{color:'#444'}},x:{ticks:{color:'#eee'}}}}});
+var sd=data.slice().sort(function(a,b){return b.BEDS-a.BEDS});
+new Chart(document.getElementById('line'),{type:'line',data:{labels:sd.map(function(r){return r.NAME_AR}),datasets:[{label:'سرير تقديري',data:sd.map(function(r){return +r.BEDS}),borderColor:'#ef5350',backgroundColor:'#ef5350',tension:.25,fill:false}]},options:{plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{color:'#ccc'},grid:{color:'#444'}},x:{ticks:{maxRotation:60,minRotation:45,font:{size:10},color:'#eee'}}}}});
+</script>
+<script>function dl(n){fetch(n).then(function(r){return r.text();}).then(function(b){var bin=atob(b.trim());var arr=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([arr],{type:'application/zip'}));a.download=n;a.click();});}</script>
+</body></html>
